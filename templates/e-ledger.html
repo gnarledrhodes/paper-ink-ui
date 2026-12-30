@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E 台账 · 纸墨</title>
+<link rel="stylesheet" href="../paper.css">
+</head>
+<body>
+<main class="page t-ledger">
+  <header class="head"><h1>书目</h1><button class="btn main">添一本</button></header>
+  <form class="filter">
+    <div><label for="t-q">书名或作者</label><input id="t-q" type="search"></div>
+    <div><label for="t-s">状态</label><select id="t-s"><option>全部</option><option>在读</option></select></div>
+  </form>
+  <table>
+    <thead><tr><th>书名</th><th>状态</th><th class="r">页数</th><th class="r">花费（元）</th><th>最近翻开</th><th><span class="sr">操作</span></th></tr></thead>
+    <tbody>
+      <tr><td data-l="书名"><b>城市的边界</b></td><td data-l="状态"><span class="need">明天到期</span></td><td data-l="页数" class="r num">312</td><td data-l="花费（元）" class="r num">0.00</td><td data-l="最近翻开" class="num">2026-12-29</td><td class="act"><button class="btn plain">续借</button></td></tr>
+      <tr><td data-l="书名"><b>走路的人</b></td><td data-l="状态">在读</td><td data-l="页数" class="r num">1,048</td><td data-l="花费（元）" class="r num">86.50</td><td data-l="最近翻开" class="num">2026-12-27</td><td class="act"><button class="btn plain">记进度</button></td></tr>
+      <tr><td data-l="书名"><b>河流简史</b></td><td data-l="状态">读完</td><td data-l="页数" class="r num">226</td><td data-l="花费（元）" class="r num">42.00</td><td data-l="最近翻开" class="num">2026-11-08</td><td class="act"><button class="btn plain">写短评</button></td></tr>
+    </tbody>
+  </table>
+</main>
+<footer class="demo"><a class="btn plain" href="../index.html">全部骨架</a><button class="btn plain" id="mode" type="button">夜读</button></footer>
+<script src="../demo.js"></script>
+</body>
+</html>

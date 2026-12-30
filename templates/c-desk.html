@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C 案头 · 纸墨</title>
+<link rel="stylesheet" href="../paper.css">
+</head>
+<body>
+<main class="page t-desk">
+  <div class="bar" role="group" aria-label="工具">
+    <button class="btn plain">撤销</button>
+    <button class="btn plain" aria-pressed="true">对照原文</button>
+    <button class="btn plain">更多</button>
+    <span class="note saved">9:20 已保存</span>
+  </div>
+  <div class="desk">
+    <section>
+      <h1>译稿 · 第二段</h1>
+      <label for="t-draft">译文</label>
+      <textarea id="t-draft" rows="7">最早的街道不是画出来的，是走出来的。</textarea>
+    </section>
+    <aside>
+      <h2>这一段的设置</h2>
+      <label for="t-tone">语气</label>
+      <select id="t-tone"><option>平实</option><option>书面</option></select>
+      <label for="t-len">目标字数</label>
+      <input id="t-len" inputmode="numeric" value="二百" aria-invalid="true" aria-describedby="t-len-e">
+      <p class="err" id="t-len-e">请填数字，例如 200。</p>
+    </aside>
+  </div>
+  <div class="end"><button class="btn main">交稿</button><button class="btn">存为草稿</button></div>
+</main>
+<footer class="demo"><a class="btn plain" href="../index.html">全部骨架</a><button class="btn plain" id="mode" type="button">夜读</button></footer>
+<script src="../demo.js"></script>
+</body>
+</html>
