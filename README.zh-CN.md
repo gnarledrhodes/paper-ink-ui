@@ -46,3 +46,7 @@
 - [Ant Design](https://ant.design/docs/spec/introduce)
 
 本仓库不含这五家的原文、图片、字体、图标或标志。各名称和商标归各自所有。本项目与它们没有关系，也未经它们认可。
+
+## 许可证
+
+[MIT](LICENSE)

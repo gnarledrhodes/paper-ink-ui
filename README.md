@@ -48,3 +48,7 @@ For the original guidelines, visit the official sites:
 - [Ant Design](https://ant.design/docs/spec/introduce)
 
 This repository contains no original text, images, fonts, icons or logos from these five systems. All names and trademarks belong to their owners. This project is not affiliated with or endorsed by any of them.
+
+## License
+
+[MIT](LICENSE)
