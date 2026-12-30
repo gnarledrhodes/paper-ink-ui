@@ -1,41 +1,45 @@
-# 纸墨 paper-ink-ui
+# paper-ink-ui
 
-五套中文网页骨架，加一份给 AI 用的设计 skill。
+English | [简体中文](README.zh-CN.md)
 
-它融合了谷歌 Material 3、苹果 HIG、微软 Fluent 2、IBM Carbon、蚂蚁 Ant Design 里共通的做法，用自己的话重写，再配上暖纸底、宋体标题的「纸墨」外观。
+Five web page templates, plus a design skill you can hand to an AI assistant.
 
-## 看效果
+It brings together ideas shared by Google Material 3, Apple's Human Interface Guidelines, Microsoft Fluent 2, IBM Carbon and Ant Design, rewritten in our own words. The look is called "Paper & Ink" (纸墨): a warm paper background, serif headings and thin lines, in light and dark themes.
 
-下载后双击 `index.html` 即可，不用安装任何东西。放到 GitHub Pages 上也能直接打开。
+> The demo pages and `SKILL.md` are currently written in Chinese, and the type sizes are tuned for Chinese text.
 
-## 五套骨架
+## See it
 
-| 文件 | 使用者来做什么 | 主要参考 |
+Download the repository and double-click `index.html`. There is nothing to install. It also works on GitHub Pages.
+
+## The five templates
+
+| File | What the visitor came to do | Main influence |
 |---|---|---|
-| `templates/a-today.html` | 知道现在该做哪件事 | 苹果 |
-| `templates/b-split.html` | 在许多条目里挑一条细看 | 谷歌 |
-| `templates/c-desk.html` | 长时间动手 | 微软 |
-| `templates/d-report.html` | 看懂一组数字 | IBM |
-| `templates/e-ledger.html` | 查找、核对、修改许多记录 | 蚂蚁 |
+| `templates/a-today.html` | Find out what to do right now | Apple |
+| `templates/b-split.html` | Pick one item from many and read it closely | Google |
+| `templates/c-desk.html` | Work hands-on for a long stretch | Microsoft |
+| `templates/d-report.html` | Understand a set of numbers | IBM |
+| `templates/e-ledger.html` | Find, check and edit many records | Ant Design |
 
-## 怎么用
+## Use it
 
-- **自己写网页：** 引入 `paper.css`，复制对应骨架里 `<main>` 的内容，换成真实数据。想换外观，只改 `:root` 里的变量。
-- **交给 AI：** 把整个文件夹作为 skill 使用，或者让 AI 先读 `SKILL.md`，再说「用 A 骨架做首页」。
+- **Building a page yourself:** link `paper.css`, copy the contents of `<main>` from the template you need, and put in your real data. To change the look, edit only the variables in `:root`.
+- **Working with an AI assistant:** use the whole folder as a skill, or ask the assistant to read `SKILL.md` first and then say "use template A for the home page".
 
-## 五家都同意的事
+## What all five systems agree on
 
-1. 一处只有一个主动作。
-2. 靠远近分组，少用框。
-3. 少用强调色，也不只靠颜色表达意思。
-4. 尺寸来自同一套数值。
-5. 文案短而具体，出错时告诉人怎么办。
+1. One main action per area.
+2. Group things by distance, and use fewer boxes.
+3. Use accent colours sparingly, and never rely on colour alone.
+4. Take every size from one shared scale.
+5. Keep text short and specific, and when something goes wrong, say what to do next.
 
-各家不一致的地方，这里做了取舍，理由是中文阅读和长时间使用：正文 15，长文 17，间距以 4 起步，点击区 44，触屏 48。
+Where the systems differ, this project picks what suits Chinese reading and long sessions: 15 px interface text, 17 px long-form text, spacing that starts at 4 px, and 44 px click targets (48 px on touch screens).
 
-## 出处与声明
+## Sources and disclaimer
 
-想看原文，请去各家官网：
+For the original guidelines, visit the official sites:
 
 - [Material Design 3](https://m3.material.io)
 - [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines)
@@ -43,4 +47,4 @@
 - [Carbon Design System](https://www.carbondesignsystem.com)
 - [Ant Design](https://ant.design/docs/spec/introduce)
 
-本仓库不含这五家的原文、图片、字体、图标或标志。各名称和商标归各自所有。本项目与它们没有关系，也未经它们认可。
+This repository contains no original text, images, fonts, icons or logos from these five systems. All names and trademarks belong to their owners. This project is not affiliated with or endorsed by any of them.
